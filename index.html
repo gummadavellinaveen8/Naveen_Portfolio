@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Naveen Gummadavelli — Data Engineer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><h1>Naveen Gummadavelli</h1></a>
+      <nav>
+        <a class="active" href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="about.html">About</a>
+        <a class="btn" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="kicker">Data Engineer</div>
+      <h2>Designing reliable data platforms that ship insight on time.</h2>
+      <p class="subtitle">
+        I build robust pipelines, streaming systems and analytics layers across Snowflake, AWS, and modern data stacks.
+        Python • SQL • Java • TypeScript • Kafka • Airflow • Spark • dbt • Power BI
+      </p>
+      <div class="hero-cta">
+        <a class="btn" href="projects.html">View Projects</a>
+        <a class="btn" href="experience.html">Work Experience</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>Featured Projects</h2>
+        <a href="projects.html">See all</a>
+      </div>
+      <div class="grid">
+        <a class="card" href="public/iot-authentication.html">
+          <img src="assets/images/iot-authentication.png" alt="IoT Authentication project">
+          <div class="pad">
+            <h3>IoT Authentication (Capstone)</h3>
+            <p class="subtitle">Survey-driven insights & secure auth patterns for consumer IoT.</p>
+            <div class="stack">
+              <span class="tag">Java</span><span class="tag">AWS</span><span class="tag">API</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="card" href="public/covid-analysis.html">
+          <img src="assets/images/covid-analysis.png" alt="Covid analysis project">
+          <div class="pad">
+            <h3>Covid-19 ML Analysis</h3>
+            <p class="subtitle">EDA → modeling → dashboarding with modern ML tools.</p>
+            <div class="stack">
+              <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">SageMaker</span>
+            </div>
+          </div>
+        </a>
+
+        <a class="card" href="public/attendance-system.html">
+          <img src="assets/images/attendance-system.png" alt="Automated attendance system">
+          <div class="pad">
+            <h3>Automated Attendance (HCI)</h3>
+            <p class="subtitle">Usability-first prototype with face recognition concepts.</p>
+            <div class="stack">
+              <span class="tag">Balsamiq</span><span class="tag">HCI</span><span class="tag">Prototyping</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>Certifications</h2>
+        <a href="about.html#certs">Details</a>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <img src="assets/images/aws-ccp.png" alt="AWS CCP">
+          <div class="pad">
+            <h3>AWS Certified Cloud Practitioner</h3>
+            <p class="subtitle">Sept 2023</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="assets/images/azure-data-engineer.png" alt="Azure Data Engineer Associate">
+          <div class="pad">
+            <h3>Microsoft Azure Data Engineer Associate</h3>
+            <p class="subtitle">June 2024</p>
+          </div>
+        </div>
+        <a class="card" href="public/credit-card-fraud.html">
+          <img src="assets/images/credit-card-fraud.png" alt="Credit card fraud detection">
+          <div class="pad">
+            <h3>Credit Card Fraud Detection</h3>
+            <p class="subtitle">B.Tech ML project with Python pipelines and modeling.</p>
+            <div class="stack">
+              <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">EDA</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="y"></span> Naveen Gummadavelli</div>
+      <div class="muted">Data Engineer • Snowflake • AWS • Kafka • Airflow • Spark</div>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>

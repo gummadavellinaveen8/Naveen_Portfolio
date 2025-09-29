@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Experience — Naveen Gummadavelli</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html"><h1>Naveen Gummadavelli</h1></a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a class="active" href="experience.html">Experience</a>
+        <a href="about.html">About</a>
+        <a class="btn" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section-title"><h2>Work Experience</h2></div>
+    <div class="timeline">
+
+      <div class="job">
+        <h3>Data Engineer — Fifth Third Bank, Cincinnati, OH</h3>
+        <div class="meta">Mar 2025 – Present</div>
+        <ul>
+          <li>Built ETL pipelines with Python/SQL/dbt on Snowflake, orchestrated via Airflow; reduced processing failures by <strong>40%</strong>.</li>
+          <li>Designed data lakes on AWS S3/Azure, integrated with Spark on Databricks; cut batch costs by <strong>35%</strong>.</li>
+          <li>Automated Kafka + AWS Glue ingestion; lowered delivery latency by <strong>30%</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Data Engineer — USAA, San Antonio, TX</h3>
+        <div class="meta">Sept 2024 – Feb 2025</div>
+        <ul>
+          <li>Migrated SSIS → dbt/Snowflake; CI/CD via Jenkins/Terraform cut setup time by <strong>50%</strong>.</li>
+          <li>Event-driven pipelines with Kafka, Lambda, Flink; enabled sub-second monitoring and improved fraud accuracy by <strong>22%</strong>.</li>
+          <li>Cross-cloud federation (Snowflake ↔ Synapse/BigQuery); enforced encryption & access controls.</li>
+          <li>Streaming with Kafka, Spark Structured Streaming, Kinesis; reduced lag by <strong>25%</strong>, powering Power BI dashboards.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Data Engineer — Viron Tech INC, Armonk, NY</h3>
+        <div class="meta">Jan 2024 – Aug 2024</div>
+        <ul>
+          <li>ETL with NiFi/Talend/Airflow → Snowflake/Redshift; DQ automation boosted analytics productivity by <strong>30%</strong>.</li>
+          <li>Deployed ML-ready features on Databricks; reproducibility via Docker/Kubernetes/GitLab CI.</li>
+          <li>CDC pipelines with dbt, Spark SS, Delta Lake; query efficiency up by <strong>40%</strong>.</li>
+          <li>Integrated PostgreSQL/Oracle/SQL Server into Snowflake/BigQuery; CI/CD reduced deployment failures by <strong>30%</strong>.</li>
+          <li>Delta Lake for high-volume logs; processing time cut by <strong>45%</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Software Engineer — Glowbrite Systems PVT LTD, Hyderabad, India</h3>
+        <div class="meta">Jan 2020 – Jul 2022</div>
+        <ul>
+          <li>Designed REST APIs with Python/Java on AWS (Lambda, RDS), integrated Snowflake for analytics.</li>
+          <li>Migrated on-prem ETL to AWS Glue & Azure Data Factory; infra costs reduced by <strong>40%</strong>.</li>
+          <li>Introduced automated data validation workflows to maintain quality and compliance.</li>
+        </ul>
+      </div>
+
+    </div>
+  </main>
+
+  <footer><div class="container footer-inner"><div>© <span id="y"></span> Naveen</div></div></footer>
+  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+</body>
+</html>
