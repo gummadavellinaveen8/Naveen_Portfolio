@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="styles.css"/>
 </head>
 <body>
+  <div class="progress" aria-hidden="true"></div>
   <header class="header">
     <div class="container nav">
       <a class="brand" href="index.html"><h1>Naveen Gummadavelli</h1></a>
@@ -22,8 +23,15 @@
 
   <main class="container">
     <div class="section-title"><h2>Projects</h2></div>
+    <div class="filters" aria-label="Project filters">
+      <button class="chip is-active" type="button" data-filter="all">All</button>
+      <button class="chip" type="button" data-filter="data">Data</button>
+      <button class="chip" type="button" data-filter="cloud">Cloud</button>
+      <button class="chip" type="button" data-filter="ml">ML</button>
+      <button class="chip" type="button" data-filter="hci">HCI</button>
+    </div>
     <div class="grid">
-      <a class="card" href="public/iot-authentication.html">
+      <a class="card" href="public/iot-authentication.html" data-tags="cloud,data">
         <img src="assets/images/iot-authentication.png" alt="IoT Authentication">
         <div class="pad">
           <h3>IoT Authentication (Capstone)</h3>
@@ -31,7 +39,7 @@
           <div class="stack"><span class="tag">Java</span><span class="tag">AWS</span><span class="tag">API</span></div>
         </div>
       </a>
-      <a class="card" href="public/covid-analysis.html">
+      <a class="card" href="public/covid-analysis.html" data-tags="ml,cloud,data">
         <img src="assets/images/covid-analysis.png" alt="Covid ML">
         <div class="pad">
           <h3>Covid-19 ML Analysis</h3>
@@ -39,7 +47,7 @@
           <div class="stack"><span class="tag">Python</span><span class="tag">SageMaker</span><span class="tag">Power BI</span></div>
         </div>
       </a>
-      <a class="card" href="public/attendance-system.html">
+      <a class="card" href="public/attendance-system.html" data-tags="hci">
         <img src="assets/images/attendance-system.png" alt="Attendance">
         <div class="pad">
           <h3>Automated Attendance (HCI)</h3>
@@ -47,7 +55,7 @@
           <div class="stack"><span class="tag">Balsamiq</span><span class="tag">HCI</span></div>
         </div>
       </a>
-      <a class="card" href="public/credit-card-fraud.html">
+      <a class="card" href="public/credit-card-fraud.html" data-tags="ml,data">
         <img src="assets/images/credit-card-fraud.png" alt="Fraud Detection">
         <div class="pad">
           <h3>Credit Card Fraud Detection</h3>
@@ -59,6 +67,7 @@
   </main>
 
   <footer><div class="container footer-inner"><div>© <span id="y"></span> Naveen</div></div></footer>
-  <script>document.getElementById('y').textContent=new Date().getFullYear()</script>
+  <a class="to-top" href="#" aria-label="Back to top">↑</a>
+  <script src="app.js" defer></script>
 </body>
 </html>
